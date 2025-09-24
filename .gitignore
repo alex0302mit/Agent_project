@@ -1,0 +1,33 @@
+# Environment variables (IMPORTANT: Don't commit your API key!)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+# Log files
+*.log
+
+# Backup files
+*_original.py
+main_original.py
